@@ -1,0 +1,7 @@
+interface:
+  display_name: "Short-Drama Lite Pipeline"
+  short_description: "Novel or script to short-drama video prompts"
+  default_prompt: "Use $shortdrama-lite-pipeline to turn this novel or script into a lightweight short-drama script, storyboard, and video prompt groups."
+
+policy:
+  allow_implicit_invocation: false
